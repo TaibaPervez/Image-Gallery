@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b0b12">
+    <meta name="description" content="FRAME is an editorial photography gallery exploring moments, places and perspectives through the art of photography.">
+    <title>FRAME — Every Frame Tells a Story</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <nav class="navigation page-shell" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="FRAME home">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span>FRAME<span class="brand-period">.</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-menu">
+          <span></span><span></span>
+        </button>
+        <div class="nav-menu" id="primary-menu">
+          <a class="nav-link" href="#top">Home</a>
+          <a class="nav-link" href="#gallery">Explore</a>
+          <a class="nav-link" href="#gallery">Collections</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="button button-small nav-cta" href="#gallery">Explore gallery <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero page-shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A JOURNAL OF THE SEEN</p>
+          <h1 id="hero-title">Every frame<br>tells a <span>story.</span></h1>
+          <p class="hero-description">An exploration of moments, places and perspectives through the art of photography.</p>
+          <a class="button hero-button" href="#gallery">Explore the gallery <span class="button-arrow" aria-hidden="true">↗</span></a>
+          <div class="hero-note"><span class="note-dot"></span> A collection of perspectives, near &amp; far</div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-image-wrap">
+            <img class="hero-image" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1600&amp;q=88" alt="Golden evening light falling over a quiet alpine lake and distant mountains" fetchpriority="high" width="1600" height="1200">
+            <div class="hero-image-shade"></div>
+            <div class="hero-caption"><span>01 — 06</span><span>THE QUIET BETWEEN</span></div>
+          </div>
+          <div class="hero-stamp" aria-hidden="true"><span>LOOK</span><span>CLOSER</span><i>✳</i></div>
+          <div class="hero-side-label" aria-hidden="true">INDEPENDENT PHOTOGRAPHY JOURNAL · EST. 2024</div>
+        </div>
+        <a class="scroll-cue" href="#gallery"><span>SCROLL TO EXPLORE</span><i aria-hidden="true"></i></a>
+      </section>
+
+      <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="page-shell">
+          <div class="section-topline"><span>THE FRAME INDEX</span><span>VOL. 01 — OPEN COLLECTION</span></div>
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> A WORLD IN DETAILS</p>
+              <h2 id="gallery-title">Curated visual<br><span>stories.</span></h2>
+            </div>
+            <p class="section-description">Discover extraordinary moments captured around the world. A little wonder, wherever you look.</p>
+          </div>
+          <div class="gallery-toolbar">
+            <div class="filters" role="group" aria-label="Filter photographs by category">
+              <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span class="filter-count">18</span></button>
+              <button class="filter-button" type="button" data-filter="nature" aria-pressed="false">Nature</button>
+              <button class="filter-button" type="button" data-filter="architecture" aria-pressed="false">Architecture</button>
+              <button class="filter-button" type="button" data-filter="travel" aria-pressed="false">Travel</button>
+              <button class="filter-button" type="button" data-filter="portraits" aria-pressed="false">Portraits</button>
+              <button class="filter-button" type="button" data-filter="technology" aria-pressed="false">Technology</button>
+            </div>
+            <p class="results-count" aria-live="polite"><span id="visible-count">18</span> frames <span aria-hidden="true">↘</span></p>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid">
+            <button class="gallery-card card-tall" type="button" data-category="nature" data-title="Where the wild things grow" data-alt="Sunlight filtering through a dense forest canopy" aria-label="Open Where the wild things grow, Nature">
+              <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Sunlight filtering through a dense forest canopy" loading="lazy" width="900" height="1200">
+              <span class="card-overlay"><span class="card-category">NATURE</span><span class="card-title">Where the wild things grow</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-wide" type="button" data-category="architecture" data-title="Lines in the light" data-alt="Sculptural modern building facade with strong geometric lines" aria-label="Open Lines in the light, Architecture">
+              <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Sculptural modern building facade with strong geometric lines" loading="lazy" width="1200" height="800">
+              <span class="card-overlay"><span class="card-category">ARCHITECTURE</span><span class="card-title">Lines in the light</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-short" type="button" data-category="travel" data-title="Somewhere, slowly" data-alt="A small boat drifting across a vivid blue mountain lake" aria-label="Open Somewhere, slowly, Travel">
+              <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="A small boat drifting across a vivid blue mountain lake" loading="lazy" width="900" height="750">
+              <span class="card-overlay"><span class="card-category">TRAVEL</span><span class="card-title">Somewhere, slowly</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-short" type="button" data-category="portraits" data-title="A softer kind of strength" data-alt="Thoughtful portrait of a woman in warm natural light" aria-label="Open A softer kind of strength, Portraits">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Thoughtful portrait of a woman in warm natural light" loading="lazy" width="900" height="750">
+              <span class="card-overlay"><span class="card-category">PORTRAITS</span><span class="card-title">A softer kind of strength</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-wide" type="button" data-category="nature" data-title="After the last light" data-alt="Pastel sunset fading over a mountain range" aria-label="Open After the last light, Nature">
+              <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Pastel sunset fading over a mountain range" loading="lazy" width="1200" height="800">
+              <span class="card-overlay"><span class="card-category">NATURE</span><span class="card-title">After the last light</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-tall" type="button" data-category="travel" data-title="The long way home" data-alt="Winding road crossing a vast green mountain landscape" aria-label="Open The long way home, Travel">
+              <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Winding road crossing a vast green mountain landscape" loading="lazy" width="900" height="1200">
+              <span class="card-overlay"><span class="card-category">TRAVEL</span><span class="card-title">The long way home</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-short" type="button" data-category="technology" data-title="A little less ordinary" data-alt="Minimal headphones and music player arranged in a dark studio" aria-label="Open A little less ordinary, Technology">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Minimal headphones and music player arranged in a dark studio" loading="lazy" width="900" height="750">
+              <span class="card-overlay"><span class="card-category">TECHNOLOGY</span><span class="card-title">A little less ordinary</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-short" type="button" data-category="architecture" data-title="A place to pause" data-alt="Quiet courtyard framed by warm terracotta architecture" aria-label="Open A place to pause, Architecture">
+              <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Quiet courtyard framed by warm terracotta architecture" loading="lazy" width="900" height="750">
+              <span class="card-overlay"><span class="card-category">ARCHITECTURE</span><span class="card-title">A place to pause</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-wide" type="button" data-category="portraits" data-title="The things we carry" data-alt="Candid portrait of a man looking toward the afternoon light" aria-label="Open The things we carry, Portraits">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Candid portrait of a man looking toward the afternoon light" loading="lazy" width="1200" height="800">
+              <span class="card-overlay"><span class="card-category">PORTRAITS</span><span class="card-title">The things we carry</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-tall" type="button" data-category="nature" data-title="Green, in every direction" data-alt="Layered tropical foliage captured from beneath the canopy" aria-label="Open Green, in every direction, Nature">
+              <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Layered tropical foliage captured from beneath the canopy" loading="lazy" width="900" height="1200">
+              <span class="card-overlay"><span class="card-category">NATURE</span><span class="card-title">Green, in every direction</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-wide" type="button" data-category="travel" data-title="Postcards from the edge" data-alt="Cliffside coastal village overlooking the blue Mediterranean Sea" aria-label="Open Postcards from the edge, Travel">
+              <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Cliffside coastal village overlooking the blue Mediterranean Sea" loading="lazy" width="1200" height="800">
+              <span class="card-overlay"><span class="card-category">TRAVEL</span><span class="card-title">Postcards from the edge</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-short" type="button" data-category="technology" data-title="Objects with intention" data-alt="Carefully designed camera lens in a softly lit studio" aria-label="Open Objects with intention, Technology">
+              <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Carefully designed camera lens in a softly lit studio" loading="lazy" width="900" height="750">
+              <span class="card-overlay"><span class="card-category">TECHNOLOGY</span><span class="card-title">Objects with intention</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-short" type="button" data-category="architecture" data-title="A study in stillness" data-alt="Minimalist concrete architecture set against an open sky" aria-label="Open A study in stillness, Architecture">
+              <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Minimalist concrete architecture set against an open sky" loading="lazy" width="900" height="750">
+              <span class="card-overlay"><span class="card-category">ARCHITECTURE</span><span class="card-title">A study in stillness</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-tall" type="button" data-category="travel" data-title="No map for this" data-alt="Traveler exploring a remote desert landscape at dusk" aria-label="Open No map for this, Travel">
+              <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Traveler exploring a remote desert landscape at dusk" loading="lazy" width="900" height="1200">
+              <span class="card-overlay"><span class="card-category">TRAVEL</span><span class="card-title">No map for this</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-wide" type="button" data-category="nature" data-title="The shape of the sea" data-alt="Ocean waves rolling toward a quiet shoreline" aria-label="Open The shape of the sea, Nature">
+              <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Ocean waves rolling toward a quiet shoreline" loading="lazy" width="1200" height="800">
+              <span class="card-overlay"><span class="card-category">NATURE</span><span class="card-title">The shape of the sea</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-short" type="button" data-category="portraits" data-title="Finding your own light" data-alt="Joyful close-up portrait of a young woman outdoors" aria-label="Open Finding your own light, Portraits">
+              <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Joyful close-up portrait of a young woman outdoors" loading="lazy" width="900" height="750">
+              <span class="card-overlay"><span class="card-category">PORTRAITS</span><span class="card-title">Finding your own light</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-short" type="button" data-category="technology" data-title="Tomorrow, in our hands" data-alt="Modern laptop on a designer's desk, ready for the next idea" aria-label="Open Tomorrow, in our hands, Technology">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Modern laptop on a designer's desk, ready for the next idea" loading="lazy" width="900" height="750">
+              <span class="card-overlay"><span class="card-category">TECHNOLOGY</span><span class="card-title">Tomorrow, in our hands</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+            <button class="gallery-card card-wide" type="button" data-category="technology" data-title="Signals from elsewhere" data-alt="Intricate electronic circuit board photographed in rich detail" aria-label="Open Signals from elsewhere, Technology">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Intricate electronic circuit board photographed in rich detail" loading="lazy" width="1200" height="800">
+              <span class="card-overlay"><span class="card-category">TECHNOLOGY</span><span class="card-title">Signals from elsewhere</span><span class="card-open" aria-hidden="true">↗</span></span>
+            </button>
+          </div>
+          <p class="gallery-endnote"><span>END OF COLLECTION</span><span>MADE TO BE LOOKED AT TWICE <i aria-hidden="true">✳</i></span></p>
+        </div>
+      </section>
+
+      <section class="about-section page-shell" id="about" aria-labelledby="about-title">
+        <div class="about-mark" aria-hidden="true">F<span>.</span></div>
+        <div class="about-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE FRAME PHILOSOPHY</p>
+          <h2 id="about-title">Made for the<br>moments <span>between.</span></h2>
+          <p>FRAME is an independent photography journal for the curious. We believe the best stories aren't always the loudest — sometimes, you just have to look a little closer.</p>
+          <a class="text-link" href="#top">A little more about us <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="about-aside"><span>01</span><span>OBSERVE<br>WHAT MOVES YOU</span></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-inner">
+        <a class="brand footer-brand" href="#top" aria-label="FRAME home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>FRAME<span class="brand-period">.</span></span></a>
+        <p>For the love of looking closer.</p>
+        <span class="footer-copy">© 2026 FRAME JOURNAL</span>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph viewer" aria-hidden="true" inert>
+      <button class="lightbox-close" type="button" aria-label="Close image viewer">×</button>
+      <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous image">←</button>
+      <figure class="lightbox-figure">
+        <div class="lightbox-image-wrap"><img class="lightbox-image" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt=""></div>
+        <figcaption class="lightbox-caption">
+          <div><span class="lightbox-category"></span><h2 class="lightbox-title"></h2></div>
+          <span class="lightbox-counter" aria-live="polite"></span>
+        </figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="Next image">→</button>
+    </div>
+  </body>
+</html>
